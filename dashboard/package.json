@@ -10,15 +10,15 @@
     "deploy": "astro build && wrangler deploy"
   },
   "dependencies": {
-    "@astrojs/preact": "^6.0.6",
-    "@supabase/supabase-js": "^2.117.2",
+    "@astrojs/preact": "^6.1.0",
+    "@supabase/supabase-js": "^2.117.3",
     "astro": "^7.3.5",
     "preact": "^10.29.8"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.4",
-    "playwright-core": "^1.56.0",
+    "@astrojs/check": "^0.9.5",
+    "playwright-core": "^1.56.1",
     "typescript": "^5.9.3",
-    "wrangler": "^4.141.0"
+    "wrangler": "^4.142.0"
   }
 }

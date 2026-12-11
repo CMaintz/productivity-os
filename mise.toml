@@ -2,7 +2,7 @@
 # Copy to a repo's mise.toml and adjust the tool versions. See CONTRACT.md.
 
 [tools]
-node = "22.14.0" # pin to whatever the repo actually uses
+node = "22.15.0" # pin to whatever the repo actually uses
 # deno = "2.9.7"  # uncomment if the repo has Deno code (see FOUNDRY_DENO_PATHS below)
 
 [env]
